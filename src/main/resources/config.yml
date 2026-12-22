@@ -1,0 +1,48 @@
+# Réglages communs aux deux modes
+# Taille de la base : carré de 30 x 30 blocs centré sur la position où /fk setbase est tapé
+# (un ennemi ne peut jamais y poser de blocs ni y casser à la main)
+base-size: 30
+# Affiche le contour des bases en particules aux joueurs proches
+base-outline: true
+# Vider l'inventaire des joueurs au lancement de la partie
+clear-inventory-on-start: true
+
+# Capture de la salle des coffres (règle FK de Siphano) :
+# toute l'équipe attaquante doit rester dans la salle ennemie pendant ce temps (secondes)
+capture-seconds: 60
+# true = la capture ne compte pas tant qu'un défenseur vivant est dans la salle
+capture-require-no-defenders: true
+# marge (blocs) autour des coffres enregistrés pour définir la salle (détectée automatiquement)
+chest-room-margin: 2
+# la salle des coffres doit être enterrée : de 1 à N blocs sous le spawn du royaume
+chest-room-max-depth: 20
+
+# Modes de jeu : /fk mode <normal|rapide>  (ou /fk start rapide)
+# objective : "chestroom" = salle des coffres (capturée par toute l'équipe ennemie, comme chez Siphano)
+#             "heart"  = cœur (frapper le bloc cœur, heart-hp points de vie)
+modes:
+  normal:
+    objective: chestroom
+    day-length-minutes: 20   # durée d'un jour de jeu en minutes réelles
+    pvp-day: 2
+    nether-day: 3
+    assault-day: 7
+    end-day: 5
+  rapide:
+    objective: heart
+    day-length-minutes: 5
+    pvp-day: 2
+    nether-day: 3
+    assault-day: 4
+    end-day: 5
+    heart-hp: 60
+
+# Map de jeu
+map:
+  # Nom du dossier du monde (à mettre à la racine du serveur, à côté de "world")
+  world: andhora_violette
+  # Taille de la bordure : 500 = zone de 500 x 500 blocs
+  size: 500
+  # Centre de la bordure (ou /fk map center en étant au centre de la map)
+  center-x: 0
+  center-z: 0

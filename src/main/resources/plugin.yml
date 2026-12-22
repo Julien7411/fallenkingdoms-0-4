@@ -1,0 +1,14 @@
+name: FallenKingdoms
+version: ${project.version}
+main: fr.fk.FallenKingdoms
+api-version: '1.21'
+description: Fallen Kingdoms - 4 royaumes, un coeur a defendre
+commands:
+  fk:
+    description: Commande principale Fallen Kingdoms
+    usage: /fk help
+    aliases: [fallenkingdoms]
+permissions:
+  fk.admin:
+    description: Administrer la partie
+    default: op
